@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Junior%20DevOps%20%2F%20Cloud%20roles-10B981?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Based%20in-Colombo%2C%20Sri%20Lanka-3B82F6?style=for-the-badge" />
-  <img src="https://komarev.com" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=malkamanuranga&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 <p align="center">
