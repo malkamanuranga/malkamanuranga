@@ -98,18 +98,24 @@ flowchart LR
 
 ---
 
+
 ## 📊 GitHub stats
 
+<!-- Stats + top languages: served from my own self-hosted github-readme-stats on Vercel -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=malkamanuranga&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malkamanuranga&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats-psi-three-33nwcfi02d.vercel.app/api?username=malkamanuranga&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats-psi-three-33nwcfi02d.vercel.app/api/top-langs/?username=malkamanuranga&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=malkamanuranga&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=malkamanuranga&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
+
+<!-- ACTIVITY GRAPH: hidden until I self-host it too (the public server is broken).
+     When deployed, replace YOUR-GRAPH-URL and delete these comment lines.
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=malkamanuranga&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <img src="https://YOUR-GRAPH-URL.vercel.app/graph?username=malkamanuranga&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Activity graph" />
 </p>
+-->
 
 ---
 
